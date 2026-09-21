@@ -1,0 +1,5 @@
+-- ============================================================
+-- CLOUDCOMPARE AI — SAMPLE DATA (DEPRECATED)
+-- All data is now fetched live from the Groq API.
+-- This file is kept for reference only.
+-- ============================================================
